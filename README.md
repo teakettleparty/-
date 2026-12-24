@@ -1,1 +1,1 @@
-<img src="https://files.catbox.moe/snrmoe.jpg" width="200"/>
+<img src="https://files.catbox.moe/snrmoe.jpg" width="400"/>
